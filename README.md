@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm an experienced ETL & Cloud Architect <br> 15 Years in IT & Services Industry |<br>
+I'm an experienced ETL & Cloud Architect <br> 15 Years in IT & Services Industry <br>
 
 
 ## 🌐 Socials:
